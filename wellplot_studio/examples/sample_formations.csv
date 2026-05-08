@@ -1,0 +1,12 @@
+Formation,Top_Depth,Base_Depth,Group,Display_Label,Colour
+Seabed,0,390,Surface,Seabed,#F2F2F2
+Naust,390,760,Nordland,Naust,#EAF2F8
+Kai,760,1140,Nordland,Kai,#EBF5FB
+Brygge 2,1140,1520,Hordaland,Brygge 2,#E8F8F5
+Brygge 1 B,1520,1900,Hordaland,Brygge 1 B,#E9F7EF
+Tare,1900,2280,Shetland,Tare,#FEF9E7
+Tang,2280,2660,Shetland,Tang,#FCF3CF
+Springar,2660,3040,Shetland,Springar,#FDEDEC
+Nise,3040,3420,Shetland,Nise,#F9EBEA
+Kvitnos,3420,3800,Shetland,Kvitnos,#F4ECF7
+Lysing,3800,4180,Shetland,Lysing,#E8DAEF

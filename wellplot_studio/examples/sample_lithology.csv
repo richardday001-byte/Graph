@@ -1,0 +1,11 @@
+Top_Depth,Base_Depth,Lithology,Colour,Hatch,Source
+390,760,Claystone,#6FA8DC,,sample
+760,1140,Claystone,#6FA8DC,,sample
+1140,1520,Marl,#BFC9CA,xx,sample
+1520,1900,Claystone,#6FA8DC,,sample
+1900,2280,Sandstone,#F4D03F,....,sample
+2280,2660,Siltstone,#D5DBDB,---,sample
+2660,3040,Claystone,#6FA8DC,,sample
+3040,3420,Marl,#BFC9CA,xx,sample
+3420,3800,Sandstone,#F4D03F,....,sample
+3800,4180,Limestone,#D7DBDD,++,sample
